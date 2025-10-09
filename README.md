@@ -35,6 +35,8 @@ Welcome to Serow POS! This guide will help you install the application on your W
 - **RAM:** Minimum 4GB recommended
 - **Disk Space:** At least 500MB free space
 
+> **Note:** Looking for other operating systems? Visit [serow.app](https://serow.app) and check the **Docs and Downloads** menu for compatible OS versions.
+
 ## Troubleshooting
 
 ### Installation Issues
@@ -52,6 +54,10 @@ Welcome to Serow POS! This guide will help you install the application on your W
 If you encounter any issues or need assistance, please contact our support team:
 
 **Email:** herringsbi@gmail.com
+
+**Website:** [serow.app](https://serow.app) - View plans, features, and chat with us
+
+**Web Version:** [erp.serow.app](https://erp.serow.app) - Access Serow POS from your browser
 
 We're here to help! Please include details about your issue and your Windows version when contacting support.
 
